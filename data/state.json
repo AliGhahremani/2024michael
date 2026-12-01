@@ -1,10 +1,10 @@
 {
-  "updated": "Nov 29, 2026",
+  "updated": "Dec 1, 2026",
   "athletes": {
     "ali": {
       "id": 20156041,
       "display": "Ali",
-      "last_epoch": 1795991035,
+      "last_epoch": 1796106071,
       "bests": {
         "649404": {
           "sec": 256,
@@ -119,7 +119,7 @@
     "jake": {
       "id": 2977194,
       "display": "Jake",
-      "last_epoch": 1795991048,
+      "last_epoch": 1796106083,
       "bests": {
         "649404": {
           "sec": 258,
@@ -229,7 +229,7 @@
     "randee": {
       "id": 100854849,
       "display": "Randee",
-      "last_epoch": 1795991063,
+      "last_epoch": 1796106097,
       "bests": {
         "649404": {
           "sec": 245,
@@ -344,7 +344,7 @@
     "michael": {
       "id": 37685935,
       "display": "Michael",
-      "last_epoch": 1795991080,
+      "last_epoch": 1796106110,
       "bests": {
         "649404": {
           "sec": 263,
