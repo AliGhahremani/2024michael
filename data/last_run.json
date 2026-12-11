@@ -6,11 +6,11 @@
     },
     "jake": {
       "attempts_populated": 14,
-      "activities_seen": 1
+      "activities_seen": 2
     },
     "randee": {
       "attempts_populated": 14,
-      "activities_seen": 4
+      "activities_seen": 3
     },
     "michael": {
       "attempts_populated": 14,
@@ -19,11 +19,11 @@
   },
   "notes": [],
   "effort_count_supported": true,
-  "finished_utc": "2026-12-10T06:01:58Z",
+  "finished_utc": "2026-12-11T07:53:27Z",
   "reads_this_run": 72,
   "window_waits": 0,
   "rate_limit_window": "66/200",
-  "rate_limit_daily": "66/2000",
+  "rate_limit_daily": "97/2000",
   "tokens_present": [
     "ali",
     "jake",
