@@ -2,7 +2,7 @@
   "riders": {
     "ali": {
       "attempts_populated": 14,
-      "activities_seen": 3
+      "activities_seen": 2
     },
     "jake": {
       "attempts_populated": 14,
@@ -10,7 +10,7 @@
     },
     "randee": {
       "attempts_populated": 14,
-      "activities_seen": 2
+      "activities_seen": 3
     },
     "michael": {
       "attempts_populated": 14,
@@ -19,11 +19,11 @@
   },
   "notes": [],
   "effort_count_supported": true,
-  "finished_utc": "2026-12-13T06:11:10Z",
-  "reads_this_run": 76,
+  "finished_utc": "2026-12-14T06:00:20Z",
+  "reads_this_run": 74,
   "window_waits": 0,
-  "rate_limit_window": "68/200",
-  "rate_limit_daily": "87/2000",
+  "rate_limit_window": "15/200",
+  "rate_limit_daily": "97/2000",
   "tokens_present": [
     "ali",
     "jake",
